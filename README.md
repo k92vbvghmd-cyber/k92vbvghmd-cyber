@@ -1,4 +1,4 @@
-## Hi there 👋
+## I'm a biochemistry student at Oxford interested in computational biology 👋
 
 <!--
 **k92vbvghmd-cyber/k92vbvghmd-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
